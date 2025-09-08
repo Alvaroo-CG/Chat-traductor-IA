@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <script src="./assets/js/main.js" defer></script>
+    <link rel="icon" type="image/png" href="./assets/img/icon-translate.png">
+    <title>Chat de traducciones IA</title>
+</head>
+<body>
+    <header class="chat__header">
+        <img src="./assets/img/icon-translate.png" alt="Chat de traducciones IA" class="header__icon">
+        <h1 class="header__title">Chat de traducciones IA</h1>
+    </header>
+
+    <section class="chat">
+        <div class="chat__messages">
+
+        </div>
+
+        <div class="chat__input-group">
+            <input type="text" id="inputText" class="chat__input" placeholder="Que quieres traducir?">
+
+            <div class="chat__inputs">
+                <select id="targetLang" class="chat__select">
+                    <option value="es">Español</option>
+                    <option value="en">Inglés</option>
+                    <option value="fr">Francés</option>
+                    <option value="it">Italiano</option>
+                    <option value="de">Alemán</option>
+                </select>
+
+                <button id="translateButton" class="chat__button">Traducir</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
