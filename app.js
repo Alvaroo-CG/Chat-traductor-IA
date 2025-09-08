@@ -47,6 +47,4 @@ app.post("/api/traducir", async (req, res) => {
 
 
 // Servir el backend
-app.listen(PORT, () => {
-  console.log(`Servidor corriendo en http://localhost:${PORT}`);
-});
+export default app;
